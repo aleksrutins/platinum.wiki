@@ -1,4 +1,5 @@
 # Platinum.JS
+__Warning__: *This page is not finished.*<br/>
 The home page with a demo is in the readme.
 ## API Reference
 + `Game`
